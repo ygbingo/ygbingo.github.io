@@ -1,0 +1,82 @@
+---
+import Article from '../components/Article.astro';
+import Home from '../components/Home.astro';
+import PostList from '../components/PostList.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { archivedPosts, getPosts, getTags, githubUrl, tagPath, toolsUrl } from '../lib/blog';
+import { blogRoutes } from '../lib/routes';
+
+export async function getStaticPaths() {
+  return [...await blogRoutes()].map(([path, page]) => ({
+    params: { route: path.slice(1, -1) },
+    props: { page },
+  }));
+}
+
+const { page } = Astro.props;
+const posts = await getPosts();
+const tags = getTags(posts);
+const post = page.kind === 'post' ? [...posts, ...archivedPosts].find((item) => item.slug === page.slug) : undefined;
+const tag = page.kind === 'tag' ? tags.find((item) => item.slug === page.slug) : undefined;
+const historicalPosts = page.kind === 'historical'
+  ? page.slugs.flatMap((slug) => [...posts, ...archivedPosts].filter((item) => item.slug === slug))
+  : [];
+const yearFormat = new Intl.DateTimeFormat('zh-CN', { year: 'numeric', timeZone: 'Asia/Shanghai' });
+const years = Map.groupBy(posts, (item) => yearFormat.format(item.date));
+---
+{page.kind === 'home' && <Home page={page.page} />}
+{post && <Article post={post} />}
+{tag && <BaseLayout title={tag.title} canonical={tagPath(tag.slug)} section="tags">
+  <div class="page-intro">
+    <a class="back-link" href="/tags/">← 全部主题</a>
+    <h1>{tag.title}</h1>
+    <p>{tag.count} 篇文章</p>
+  </div>
+  <section class="listing">
+    <div class="section-heading"><h2>文章</h2><a href={tagPath(tag.slug) + 'index.xml'}>订阅 RSS ↗</a></div>
+    <PostList posts={posts.filter((item) => item.tags.some((subject) => subject.slug === tag.slug))} />
+  </section>
+</BaseLayout>}
+{page.kind === 'archive' && <BaseLayout title="文章归档" canonical="/post/" section="archive">
+  <div class="page-intro">
+    <h1>文章归档</h1>
+    <p>{posts.length} 篇文章，按发表时间排列。</p>
+  </div>
+  <div class="listing archive">
+    {[...years].map(([year, items]) => <section>
+      <div class="section-heading"><h2>{year}</h2></div>
+      <PostList posts={items} excerpts={false} />
+    </section>)}
+  </div>
+</BaseLayout>}
+{page.kind === 'tags' && <BaseLayout title="主题" canonical="/tags/" section="tags">
+  <div class="page-intro"><h1>主题</h1><p>按主题浏览文章。</p></div>
+  <div class="tag-cloud tags-index">
+    {tags.map((item) => <a href={tagPath(item.slug)}>{item.title} <span>{item.count}</span></a>)}
+  </div>
+</BaseLayout>}
+{page.kind === 'categories' && <BaseLayout title="分类" canonical="/categories/">
+  <div class="page-intro"><h1>分类</h1><p>文章按主题和时间整理。</p><a class="action-link" href="/tags/">浏览主题 ↗</a></div>
+</BaseLayout>}
+{page.kind === 'about' && <BaseLayout title="关于" canonical="/about/" section="about">
+  <div class="page-intro"><h1>关于</h1></div>
+  <div class="prose">
+    <p>你好，我是 YG.Bingo。这个博客记录我在 AI 工具、Python 工程和软件开发中的实践。</p>
+    <ul>
+      <li><a href={githubUrl}>GitHub 上的项目</a></li>
+      <li><a href={toolsUrl}>Bingo 小工具集</a></li>
+      <li><a href="/index.xml">订阅 RSS</a></li>
+    </ul>
+  </div>
+</BaseLayout>}
+{page.kind === 'historical' && <BaseLayout title={'文章归档 · 第 ' + page.page + ' 页'} section="archive">
+  <div class="page-intro"><a class="back-link" href="/post/">← 全部归档</a><h1>文章归档</h1><p>第 {page.page} 页</p></div>
+  <div class="listing">
+    <div class="section-heading"><h2>文章</h2></div>
+    <PostList posts={historicalPosts} />
+  </div>
+</BaseLayout>}
+{page.kind === 'redirect' && <BaseLayout title="文章索引" canonical={page.target} noindex>
+  <meta slot="head" http-equiv="refresh" content={'0;url=' + page.target} />
+  <div class="page-intro"><h1>文章索引</h1><a class="action-link" href={page.target}>继续前往 →</a></div>
+</BaseLayout>}

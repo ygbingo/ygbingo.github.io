@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostList from './PostList.astro';
+import { formatDate, getPosts, getTags, homePath, pageSize, postPath, tagPath } from '../lib/blog';
+
+const { page = 1 } = Astro.props as { page?: number };
+const posts = await getPosts();
+const pages = Math.ceil(posts.length / pageSize);
+const visible = posts.slice((page - 1) * pageSize, page * pageSize);
+const featured = page === 1 ? visible[0] : undefined;
+const tags = getTags(posts).filter((tag) => tag.count > 0).slice(0, 10);
+---
+<BaseLayout title={page > 1 ? '文章 · 第 ' + page + ' 页' : undefined} canonical={homePath(page)}>
+  {page === 1 ? (
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="byline"><span></span> YG.Bingo 的技术博客</p>
+        <h1>Bingo’s<br />Blog<span>.</span></h1>
+        <p class="hero-description">记录 AI 工具、Python 工程和日常开发实践。</p>
+        <a class="action-link" href="/post/">浏览文章归档 <span aria-hidden="true">↗</span></a>
+      </div>
+      {featured && <section class="feature" aria-labelledby="feature-title">
+        <div class="feature-meta">
+          <span>最新文章</span>
+          <time datetime={featured.date.toISOString()}>{formatDate(featured.date)}</time>
+        </div>
+        <h2 id="feature-title"><a href={postPath(featured.slug)}>{featured.title}</a></h2>
+        <p>{featured.excerpt}</p>
+        <div class="feature-bottom">
+          <div class="post-tags">
+            {featured.tags.slice(0, 3).map((tag) => <a href={tagPath(tag.slug)}>{tag.title}</a>)}
+          </div>
+          <a class="read-link" href={postPath(featured.slug)}>阅读文章 <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>}
+    </div>
+  ) : <div class="page-intro"><h1>文章</h1><p>第 {page} 页，共 {pages} 页</p></div>}
+  <div class="home-content">
+    <section aria-labelledby="articles-title">
+      <div class="section-heading">
+        <h2 id="articles-title">{page === 1 ? '近期文章' : '更多文章'}</h2>
+        <a href="/post/">全部归档 <span aria-hidden="true">↗</span></a>
+      </div>
+      <PostList posts={featured ? visible.slice(1) : visible} />
+      {pages > 1 && <nav class="pagination" aria-label="文章分页">
+        {page > 1 && <a href={homePath(page - 1)}>← 上一页</a>}
+        {page < pages && <a href={homePath(page + 1)}>下一页 →</a>}
+      </nav>}
+    </section>
+    <aside class="topics" aria-labelledby="topics-title">
+      <div class="section-heading"><h2 id="topics-title">主题</h2></div>
+      <div class="tag-cloud">
+        {tags.map((tag) => <a href={tagPath(tag.slug)}>{tag.title} <span>{tag.count}</span></a>)}
+      </div>
+      <a class="text-link" href="/tags/">查看全部主题 <span aria-hidden="true">↗</span></a>
+    </aside>
+  </div>
+</BaseLayout>

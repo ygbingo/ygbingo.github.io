@@ -1,0 +1,22 @@
+{
+  "name": "bingo-blog",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "build": "astro build",
+    "preview": "astro preview",
+    "verify:routes": "node scripts/verify-routes.ts"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.0",
+    "astro": "7.4.13"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.0"
+  }
+}

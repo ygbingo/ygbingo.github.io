@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "2024-03-04-数据挖掘面试题-copy",
+    "title": "数据挖掘面试题",
+    "date": "2024-03-04T10:31:23+08:00",
+    "excerpt": "什么是数据挖掘(Data Mining) 数据挖掘是指从大量数据中提取或挖掘知识。换句话说，数据挖掘是发现大量复杂数据以发现有用模式的科学、艺术和技术。 数据",
+    "tags": [
+      {
+        "slug": "interview",
+        "title": "interview"
+      },
+      {
+        "slug": "data-mining",
+        "title": "data mining"
+      }
+    ]
+  },
+  {
+    "slug": "2024-05-14-fastapi+orm搭建python后端服务",
+    "title": "FastApi+Orm搭建Python后端服务",
+    "date": "2024-05-14T11:52:47+08:00",
+    "excerpt": "",
+    "tags": []
+  }
+]

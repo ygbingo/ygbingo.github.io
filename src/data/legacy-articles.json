@@ -1,0 +1,1533 @@
+{
+  "2026-03-09-OpenClaw的十二种使用案例": {
+    "slug": "2026-03-09-openclaw的十二种使用案例",
+    "excerpt": "OpenClaw 是一个强大的 AI Agent 平台，它让 AI 不再只是聊天工具，而是真正成为你的智能助手。本文将介绍 OpenClaw 的十二种实际使用案例，展示 AI Agent 如何改变我们的工作和生活",
+    "tags": [
+      {
+        "slug": "openclaw",
+        "title": "OpenClaw"
+      },
+      {
+        "slug": "ai",
+        "title": "AI"
+      },
+      {
+        "slug": "agent",
+        "title": "Agent"
+      },
+      {
+        "slug": "自动化",
+        "title": "自动化"
+      }
+    ],
+    "headings": [
+      "1-智能客服与自动回复",
+      "2-内容创作与营销文案",
+      "3-代码助手与开发协作",
+      "4-数据分析与报告生成",
+      "5-社交媒体自动化运营",
+      "6-个人助理与日程管理",
+      "7-知识库管理与问答系统",
+      "8-多语言翻译与本地化",
+      "9-ai-图像与视频生成",
+      "10-自动化测试与质量保证",
+      "11-智能推荐与个性化",
+      "12-工作流编排与自动化",
+      "总结"
+    ],
+    "guid": "https://ygbingo.github.io/post/2026-03-09-openclaw%E7%9A%84%E5%8D%81%E4%BA%8C%E7%A7%8D%E4%BD%BF%E7%94%A8%E6%A1%88%E4%BE%8B/"
+  },
+  "2025-06-11-Python进程与线程最全指南": {
+    "slug": "2025-06-11-python进程与线程最全指南",
+    "excerpt": "threading - 基于线程的并行执行器 threading模块提供了一种在单个进程中并发运行多个线程（进程的较小单元）的方法。它允许创建和管理线程，从而能够",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "设计模式",
+        "title": "设计模式"
+      }
+    ],
+    "headings": [
+      "threading---基于线程的并行执行器",
+      "cpython的实现细节",
+      "什么是gil",
+      "multiprocessing--基于进程的并行处理",
+      "介绍",
+      "process",
+      "上下文和启动方法",
+      "进程之间通信",
+      "进程锁",
+      "进程间共享状态",
+      "线程池推荐该方法",
+      "总结"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-06-11-python%E8%BF%9B%E7%A8%8B%E4%B8%8E%E7%BA%BF%E7%A8%8B%E6%9C%80%E5%85%A8%E6%8C%87%E5%8D%97/"
+  },
+  "2025-06-06-【Python进阶】实现单例模式的多种方法": {
+    "slug": "2025-06-06-python进阶实现单例模式的多种方法",
+    "excerpt": "在软件开发中，设计模式是解决常见问题的通用模板。单例模式（Singleton Pattern） 是最常用的设计模式之一，它确保一个类只有一个实例",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "设计模式",
+        "title": "设计模式"
+      }
+    ],
+    "headings": [
+      "一什么是单例模式",
+      "-单例模式的特点",
+      "二为什么需要单例模式",
+      "-资源共享",
+      "-全局配置管理",
+      "-控制并发访问",
+      "三python-中的单例实现方式",
+      "方法一使用模块级变量最简单",
+      "方法二使用装饰器实现单例",
+      "方法三使用-__new__-方法控制实例创建",
+      "方法四使用元类metaclass实现",
+      "四注意事项与线程安全",
+      "五总结",
+      "-结语"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-06-06-python%E8%BF%9B%E9%98%B6%E5%AE%9E%E7%8E%B0%E5%8D%95%E4%BE%8B%E6%A8%A1%E5%BC%8F%E7%9A%84%E5%A4%9A%E7%A7%8D%E6%96%B9%E6%B3%95/"
+  },
+  "2025-05-26-Python操作数据库最佳指南-会话篇": {
+    "slug": "2025-05-26-python操作数据库最佳指南-会话篇",
+    "excerpt": "在Python的数据库开发中，SQLAlchemy 是一个不可或缺的工具。它通过 ORM（对象关系映射） 技术，将数据库操作转化为面向对象的编程方",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "sqlalchemy",
+        "title": "sqlalchemy"
+      },
+      {
+        "slug": "数据库",
+        "title": "数据库"
+      }
+    ],
+    "headings": [
+      "一session-是什么为什么需要它",
+      "11-session-的定义",
+      "12-session-的原理",
+      "关键概念",
+      "二如何创建-session两种主流方式",
+      "21-方式一sessionmaker--session",
+      "适用场景",
+      "22-方式二scoped_session线程安全",
+      "为什么需要-scoped_session",
+      "三如何避免建立过多连接",
+      "1-合理配置连接池参数",
+      "1-限制连接池大小",
+      "2-连接回收与预检查",
+      "2-优化-session-管理",
+      "1-使用上下文管理器",
+      "2-避免-session-泄漏",
+      "3-控制事务边界",
+      "1-显式提交或回滚",
+      "2-使用短事务",
+      "4-批量操作减少连接请求",
+      "1-使用-add_all-和-bulk_save_objects",
+      "2-使用原生-sql-批量插入",
+      "5-监控连接池状态",
+      "1-监控指标",
+      "2-使用监控工具",
+      "6-动态调整连接池大小高级",
+      "7-避免常见错误",
+      "总结",
+      "四session-的生命周期管理",
+      "41-标准生命周期流程",
+      "示例代码",
+      "42-自动管理-sessionweb-框架中的实践",
+      "五session-的核心操作增删改查",
+      "51-增加数据",
+      "52-查询数据",
+      "53-更新数据",
+      "54-删除数据",
+      "六session-的高级用法",
+      "61-事务管理",
+      "62-连接池配置",
+      "63-session-与子查询",
+      "七session-使用的注意事项",
+      "71-避免-session-泄漏",
+      "72-多线程中的-session",
+      "73-事务边界",
+      "74-性能优化",
+      "八实战案例web-应用中的-session-管理",
+      "九总结"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-05-26-python%E6%93%8D%E4%BD%9C%E6%95%B0%E6%8D%AE%E5%BA%93%E6%9C%80%E4%BD%B3%E6%8C%87%E5%8D%97-%E4%BC%9A%E8%AF%9D%E7%AF%87/"
+  },
+  "2025-05-26-Python操作数据库最佳指南-引擎篇": {
+    "slug": "2025-05-26-python操作数据库最佳指南-引擎篇",
+    "excerpt": "一句话总结：SQLAlchemy的Engine就像一个智能的出租车调度中心，它管理着数据库连接的“车辆池”，为你的程序提供高效、稳定的数据库",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "sqlalchemy",
+        "title": "sqlalchemy"
+      },
+      {
+        "slug": "数据库",
+        "title": "数据库"
+      }
+    ],
+    "headings": [
+      "一engine是什么为什么它如此重要",
+      "比喻说明",
+      "二engine的工作原理",
+      "1-连接池管理",
+      "2-连接生命周期",
+      "3-执行sql语句",
+      "三engine的生命周期管理",
+      "1-创建engine",
+      "2-关闭engine",
+      "3-连接池的动态调整",
+      "四engine的使用场景与案例",
+      "案例1基础crud操作",
+      "案例2执行原生sql",
+      "案例3与fastapi集成",
+      "五engine的高级配置技巧",
+      "1-调试模式",
+      "2-连接超时设置",
+      "3-连接池预热",
+      "六常见问题与解决方案",
+      "1-连接池耗尽",
+      "2-连接泄漏",
+      "3-事务管理",
+      "七总结"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-05-26-python%E6%93%8D%E4%BD%9C%E6%95%B0%E6%8D%AE%E5%BA%93%E6%9C%80%E4%BD%B3%E6%8C%87%E5%8D%97-%E5%BC%95%E6%93%8E%E7%AF%87/"
+  },
+  "2025-05-22-最全的AI工具都在这了(2025-05-22更新)": {
+    "slug": "2025-05-22-最全的ai工具都在这了2025-05-22更新",
+    "excerpt": "2025年，人工智能（AI）正以前所未有的速度渗透到各行各业。从医疗健康到自动驾驶，从企业办公到创意生成，AI应用不仅解决了复杂问题，还大幅",
+    "tags": [
+      {
+        "slug": "llm",
+        "title": "llm"
+      },
+      {
+        "slug": "openai",
+        "title": "openai"
+      },
+      {
+        "slug": "deepseek",
+        "title": "deepseek"
+      },
+      {
+        "slug": "大模型",
+        "title": "大模型"
+      }
+    ],
+    "headings": [
+      "一聊天机器人全球竞逐的ai通用工具",
+      "二企业服务与流程自动化降本增效的幕后英雄",
+      "三医疗健康ai加速精准医疗落地",
+      "四agentmcp2025年ai应用的爆款公式",
+      "五ai编程工具码农的终结者",
+      "六教育与学习辅助ai赋能个性化教育",
+      "ai正在重构未来"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-05-22-%E6%9C%80%E5%85%A8%E7%9A%84ai%E5%B7%A5%E5%85%B7%E9%83%BD%E5%9C%A8%E8%BF%99%E4%BA%862025-05-22%E6%9B%B4%E6%96%B0/"
+  },
+  "2025-05-01-Cline+Deepseek+MCP实现天气查询": {
+    "slug": "2025-05-01-cline+deepseek+mcp实现天气查询",
+    "excerpt": "听说CoT模型架构过时了？现在流行MCP了？来亲自试试，看看MCP到底是个什么东西 什么是MCP服务 轻量级程序，通过标准的 Model Context Protocol 提供特定能力。",
+    "tags": [
+      {
+        "slug": "llm",
+        "title": "llm"
+      },
+      {
+        "slug": "mcp",
+        "title": "MCP"
+      },
+      {
+        "slug": "deepseek",
+        "title": "deepseek"
+      }
+    ],
+    "headings": [
+      "什么是mcp服务",
+      "开发一个查天气的mcp服务",
+      "1-准备条件",
+      "2-开发第一个mcp-server",
+      "3-构建mcp服务器",
+      "4-测试",
+      "5-在vscode的cline插件中添加mcp服务"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-05-01-cline+deepseek+mcp%E5%AE%9E%E7%8E%B0%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2/"
+  },
+  "2025-04-29-超越DeepSeek阿里最新开源模型Qwen3": {
+    "slug": "2025-04-29-超越deepseek阿里最新开源模型qwen3",
+    "excerpt": "近日，阿里巴巴重磅开源了新一代大语言模型——Qwen3！这款模型不仅性能全面超越Llama 4、DeepSeek-R1等顶尖模型，还首次引入“",
+    "tags": [
+      {
+        "slug": "llm",
+        "title": "llm"
+      },
+      {
+        "slug": "qwen3",
+        "title": "Qwen3"
+      },
+      {
+        "slug": "deepseek",
+        "title": "deepseek"
+      },
+      {
+        "slug": "大模型",
+        "title": "大模型"
+      }
+    ],
+    "headings": [
+      "一qwen3有哪些核心亮点",
+      "二如何快速上手qwen3",
+      "1-开源平台与下载方式",
+      "2-部署与调用方法",
+      "3-实战技巧",
+      "三qwen3适合哪些应用场景",
+      "四本地使用qwen3",
+      "五结语qwen3开启ai新纪元"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-04-29-%E8%B6%85%E8%B6%8Adeepseek%E9%98%BF%E9%87%8C%E6%9C%80%E6%96%B0%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8Bqwen3/"
+  },
+  "2025-04-15-【炸裂】Python后台任务Celery全面解析(二)-执行池(Execution Pool)类型": {
+    "slug": "2025-04-15-炸裂python后台任务celery全面解析二-执行池execution-pool类型",
+    "excerpt": "在 Python 的 Celery 分布式任务队列中，-P 参数用于指定 执行池（Execution Pool）类型，它决定了 Celery Worker 如何并发处理任务。不同执行池对任务的调度方式",
+    "tags": [
+      {
+        "slug": "fastapi",
+        "title": "fastapi"
+      },
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "celery",
+        "title": "celery"
+      }
+    ],
+    "headings": [
+      "一-p-参数的核心作用",
+      "二-p-参数支持的执行池类型及区别",
+      "关键区别解析",
+      "三参数选择的实践建议",
+      "四调优技巧"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-04-15-%E7%82%B8%E8%A3%82python%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1celery%E5%85%A8%E9%9D%A2%E8%A7%A3%E6%9E%90%E4%BA%8C-%E6%89%A7%E8%A1%8C%E6%B1%A0execution-pool%E7%B1%BB%E5%9E%8B/"
+  },
+  "2025-04-15-【炸裂】Python后台任务Celery全面解析": {
+    "slug": "2025-04-15-炸裂python后台任务celery全面解析",
+    "excerpt": "Python 的 Celery 框架是一个专注于分布式任务队列和异步任务调度的开源工具，其设计理念基于生产者-消费者模型，通过解耦任务执行与主程序逻辑，显著提升系统的",
+    "tags": [
+      {
+        "slug": "fastapi",
+        "title": "fastapi"
+      },
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "celery",
+        "title": "celery"
+      }
+    ],
+    "headings": [
+      "一核心概念与架构",
+      "二应用场景",
+      "三基础使用步骤",
+      "四进阶特性与优化",
+      "五生产环境建议",
+      "总结"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-04-15-%E7%82%B8%E8%A3%82python%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1celery%E5%85%A8%E9%9D%A2%E8%A7%A3%E6%9E%90/"
+  },
+  "2025-04-14-FastAPI后台任务框架对比BackgroundTasks和Celery": {
+    "slug": "2025-04-14-fastapi后台任务框架对比backgroundtasks和celery",
+    "excerpt": "在Python生态中，处理异步任务和定时调度主要有三种方案：FastAPI的后台任务（BackgroundTasks）、Celery分布式任",
+    "tags": [
+      {
+        "slug": "fastapi",
+        "title": "fastapi"
+      },
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "celery",
+        "title": "celery"
+      }
+    ],
+    "headings": [
+      "一fastapi后台任务",
+      "核心功能",
+      "执行模型",
+      "适用场景",
+      "性能优化",
+      "二celery",
+      "核心功能-1",
+      "执行模型-1",
+      "适用场景-1",
+      "性能优化-1",
+      "三apscheduler",
+      "核心功能-2",
+      "执行模型-2",
+      "适用场景-2",
+      "性能优化-2",
+      "四对比总结",
+      "五架构设计差异",
+      "选型建议"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-04-14-fastapi%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1%E6%A1%86%E6%9E%B6%E5%AF%B9%E6%AF%94backgroundtasks%E5%92%8Ccelery/"
+  },
+  "2025-04-14-FastAPI后台任务框架对比": {
+    "slug": "2025-04-14-fastapi后台任务框架对比",
+    "excerpt": "在Python生态中，处理异步任务和定时调度主要有三种方案：FastAPI的后台任务（BackgroundTasks）、Celery分布式任",
+    "tags": [
+      {
+        "slug": "interview",
+        "title": "interview"
+      },
+      {
+        "slug": "data-mining",
+        "title": "data mining"
+      }
+    ],
+    "headings": [
+      "一fastapi后台任务",
+      "核心功能",
+      "执行模型",
+      "适用场景",
+      "性能优化",
+      "二celery",
+      "核心功能-1",
+      "执行模型-1",
+      "适用场景-1",
+      "性能优化-1",
+      "三apscheduler",
+      "核心功能-2",
+      "执行模型-2",
+      "适用场景-2",
+      "性能优化-2",
+      "四对比总结",
+      "五架构设计差异",
+      "选型建议"
+    ],
+    "guid": "https://ygbingo.github.io/post/2025-04-14-fastapi%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1%E6%A1%86%E6%9E%B6%E5%AF%B9%E6%AF%94/"
+  },
+  "2024-05-14-windows11安装个人博客框架hugo": {
+    "slug": "2024-05-14-windows11安装个人博客框架hugo",
+    "excerpt": "本篇博客采用choco的方式安装hugo Installing Install choco 使用管理员方式打开Powershell 执行Get-ExecutionPolicy, 如果出现提示",
+    "tags": [
+      {
+        "slug": "hugo",
+        "title": "hugo"
+      },
+      {
+        "slug": "choco",
+        "title": "choco"
+      },
+      {
+        "slug": "博客",
+        "title": "博客"
+      }
+    ],
+    "headings": [
+      "installing",
+      "install-choco",
+      "install-hugo",
+      "reference"
+    ],
+    "guid": "https://ygbingo.github.io/post/2024-05-14-windows11%E5%AE%89%E8%A3%85%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2%E6%A1%86%E6%9E%B6hugo/"
+  },
+  "2024-03-04-数据挖掘面试题": {
+    "slug": "2024-03-04-数据挖掘面试题",
+    "excerpt": "什么是数据挖掘(Data Mining) 数据挖掘是指从大量数据中提取或挖掘知识。换句话说，数据挖掘是发现大量复杂数据以发现有用模式的科学、艺术和技术。 数据",
+    "tags": [
+      {
+        "slug": "interview",
+        "title": "interview"
+      },
+      {
+        "slug": "data-mining",
+        "title": "data mining"
+      }
+    ],
+    "headings": [
+      "什么是数据挖掘data-mining",
+      "数据挖掘有哪些任务",
+      "数据挖掘的步骤有哪些",
+      "解释一下知识发现kdd-knowledge-discovery-from-data的流程",
+      "什么是分类classification",
+      "解释一下evolution和deviation",
+      "什么是预测prediction",
+      "什么是决策树",
+      "决策树有什么优势",
+      "解释一下数据挖掘中的贝叶斯分类",
+      "阐述一下模糊逻辑fuzzy-logic的重要性",
+      "什么是神经网络",
+      "神经网络如何进行反向传播",
+      "什么是遗传算法genetic-algorithm",
+      "什么是分类准确度",
+      "什么是聚类",
+      "分类和聚类的区别是什么",
+      "解释数据挖掘中的关联算法",
+      "解释如何使用-sql-server-数据挖掘中包含的数据挖掘算法",
+      "解释一下过拟合over-fitting",
+      "解释一下决策树剪枝tree-pruning",
+      "什么是sting",
+      "解释一下k-means算法",
+      "解释一下精确率和召回率",
+      "t检验和z检验的理想情况是什么",
+      "如何进行异常值检测",
+      "解释一下分类器中的预剪枝prepruning和后剪枝postpruning",
+      "如何处理异常数据",
+      "pca和fa的区别",
+      "数据挖掘和数据分析的区别",
+      "方差和协方差的区别是什么",
+      "假设检验有哪些"
+    ],
+    "guid": "https://ygbingo.github.io/post/2024-03-04-%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98%E9%9D%A2%E8%AF%95%E9%A2%98/"
+  },
+  "2024-02-07-MongoDB面试题[高级类]": {
+    "slug": "2024-02-07-mongodb面试题高级类",
+    "excerpt": "在MongoDB中如何搜索 “find”方法用于在 MongoDB 中执行查询。查询返回集合中的文档子集，从没有文档到整个集合。返回哪些文档由 find 的第一个参数决",
+    "tags": [
+      {
+        "slug": "interview",
+        "title": "interview"
+      },
+      {
+        "slug": "mongodb",
+        "title": "mongoDB"
+      }
+    ],
+    "headings": [
+      "在mongodb中如何搜索",
+      "解释一下索引indexing",
+      "mongodb中的地理空间索引是什么what-are-geospatial-indexes-in-mongodb",
+      "解释一下分片sharding",
+      "解释一下-mongodb-中的-set-修饰符",
+      "解释一下事务transactions",
+      "mongo的图表charts是什么",
+      "解释一下mongo的聚合框架aggregation-framework",
+      "什么是mongo的副本集replica-set",
+      "解释mongo的复制架构replication-architecture",
+      "mongo备份和恢复常用工具"
+    ],
+    "guid": "https://ygbingo.github.io/post/2024-02-07-mongodb%E9%9D%A2%E8%AF%95%E9%A2%98%E9%AB%98%E7%BA%A7%E7%B1%BB/"
+  },
+  "2024-02-07-MongoDB面试题[基础类]": {
+    "slug": "2024-02-07-mongodb面试题基础类",
+    "excerpt": "MongoDB有什么优势(advantages) MongoDB 支持字段、基于范围、字符串模式匹配类型的查询。用于搜索数据库中的数据 MongoDB 支持任意字段的主索引",
+    "tags": [
+      {
+        "slug": "interview",
+        "title": "interview"
+      },
+      {
+        "slug": "mongodb",
+        "title": "mongoDB"
+      }
+    ],
+    "headings": [
+      "mongodb有什么优势advantages",
+      "mongo中的document是什么",
+      "mongo中的集合collection",
+      "mongo中的数据库databases",
+      "在mongo中如何进行横向扩展scale-out-occur",
+      "mongo的特性有哪些features",
+      "如何插入数据",
+      "如何更新文档",
+      "如何删除某个文档",
+      "如何查询某个数据",
+      "什么时候使用mongodb"
+    ],
+    "guid": "https://ygbingo.github.io/post/2024-02-07-mongodb%E9%9D%A2%E8%AF%95%E9%A2%98%E5%9F%BA%E7%A1%80%E7%B1%BB/"
+  },
+  "2024-02-07-Python面试题[高级类]": {
+    "slug": "2024-02-07-python面试题高级类",
+    "excerpt": "比较一下进程、线程、协程 Python中的进程（Process），线程（Thread），和协程（Coroutine）是用于处理并发的不同工具，",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "Python"
+      },
+      {
+        "slug": "面经",
+        "title": "面经"
+      }
+    ],
+    "headings": [
+      "比较一下进程线程协程",
+      "python的gil",
+      "python中如何进行内存管理的",
+      "介绍一下python的生成器generators",
+      "介绍一下python装饰器decorators",
+      "介绍一下python的迭代器iterators",
+      "介绍一下dict和list的推导器comprehensions",
+      "介绍一下lambda表达式",
+      "如何复制一个对象",
+      "range和xrange的区别",
+      "什么是pythonpath",
+      "py-和-pyc-有什么区别",
+      "python的解释过程interpreted",
+      "args和kwargs"
+    ],
+    "guid": "https://ygbingo.github.io/post/2024-02-07-python%E9%9D%A2%E8%AF%95%E9%A2%98%E9%AB%98%E7%BA%A7%E7%B1%BB/"
+  },
+  "2024-02-07-Python面试题[基础类]": {
+    "slug": "2024-02-07-python面试题基础类",
+    "excerpt": "收录常见的Python面试题 Python的好处 Python 是一种高级、解释型、通用编程语言。作为一种通用语言，它可以通过正确的工具/库来构建几乎任何类",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "Python"
+      },
+      {
+        "slug": "面经",
+        "title": "面经"
+      }
+    ],
+    "headings": [
+      "python的好处",
+      "什么是解释型语言",
+      "介绍一下pep8",
+      "介绍一下python的作用域scope",
+      "比较一下python的列表list和元组tuples",
+      "python中常见的内置数据类型有哪些",
+      "pass在python中的作用",
+      "python中的模块modules和包packages",
+      "python中的global-private-protected属性",
+      "python中self的作用",
+      "介绍一下__init__",
+      "介绍一下break-continue-pass",
+      "介绍一下python的切片slicing",
+      "python-arrays和list的区别"
+    ],
+    "guid": "https://ygbingo.github.io/post/2024-02-07-python%E9%9D%A2%E8%AF%95%E9%A2%98%E5%9F%BA%E7%A1%80%E7%B1%BB/"
+  },
+  "2022-10-13-Meta市值下降,VR到底差在哪？": {
+    "slug": "2022-10-13-meta市值下降vr到底差在哪",
+    "excerpt": "Connect 2021 大会，扎克伯格将 Facebook 改名为 Meta，标志性的大拇指标志被撤下，换成了一个代表未来发展方向的无穷符号。 仅 2021 年，Meta 就为元宇宙投入了 100 亿美",
+    "tags": [
+      {
+        "slug": "vr",
+        "title": "VR"
+      },
+      {
+        "slug": "meta",
+        "title": "meta"
+      }
+    ],
+    "headings": [],
+    "guid": "https://ygbingo.github.io/post/2022-10-13-meta%E5%B8%82%E5%80%BC%E4%B8%8B%E9%99%8Dvr%E5%88%B0%E5%BA%95%E5%B7%AE%E5%9C%A8%E5%93%AA/"
+  },
+  "2022-10-12-[算法基础]LectureNote1": {
+    "slug": "2022-10-12-算法基础lecturenote1",
+    "excerpt": "算法的作用 什么是算法？ 计算问题 把输入转换成输出的计算步骤 为什么要研究算法？ 计算机的运行速度不是无限快的 存储器不是免费的 算法解决了什么？ 比较下",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "Python"
+      },
+      {
+        "slug": "algorithm",
+        "title": "Algorithm"
+      },
+      {
+        "slug": "算法导论",
+        "title": "《算法导论》"
+      }
+    ],
+    "headings": [
+      "算法的作用",
+      "算法基础",
+      "排序",
+      "插入排序",
+      "归并排序",
+      "冒泡排序",
+      "查找",
+      "最大子数组问题",
+      "基本的数据结构",
+      "栈与队列",
+      "常用概念",
+      "习题"
+    ],
+    "guid": "https://ygbingo.github.io/post/2022-10-12-%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80lecturenote1/"
+  },
+  "2022-07-07-【python处理数据】使用pandas处理Excel": {
+    "slug": "2022-07-07-python处理数据使用pandas处理excel",
+    "excerpt": "思考一下这个问题： 有一个年纪成绩表.xlsx文件，包含：班级、姓名、语文、数学、英语，这个年级一共有五个班，现在想把五个班的成绩分别存到不同",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "Python"
+      },
+      {
+        "slug": "pandas",
+        "title": "Pandas"
+      }
+    ],
+    "headings": [
+      "前提",
+      "读取excel文件",
+      "写入excel文件",
+      "参考"
+    ],
+    "guid": "https://ygbingo.github.io/post/2022-07-07-python%E5%A4%84%E7%90%86%E6%95%B0%E6%8D%AE%E4%BD%BF%E7%94%A8pandas%E5%A4%84%E7%90%86excel/"
+  },
+  "2021-11-04-使用label studio标注对话文件": {
+    "slug": "2021-11-04-使用label-studio标注对话文件",
+    "excerpt": "最近有个小朋友接个任务，已经收集了一些对话，需要对里面的对话内容打标，提取出质量较好的对话。 前提 已有的对话样本 已经搭建好Label Studio 步骤 创建",
+    "tags": [
+      {
+        "slug": "machine-learning",
+        "title": "Machine Learning"
+      },
+      {
+        "slug": "label-studio",
+        "title": "Label Studio"
+      },
+      {
+        "slug": "dialogue",
+        "title": "Dialogue"
+      }
+    ],
+    "headings": [
+      "前提",
+      "步骤",
+      "1-创建项目并指定label-template",
+      "1-1-通过可视化界面创建",
+      "1-2-也可以通过code创建",
+      "2-创建label-task",
+      "3-标注",
+      "4-导出标注结果"
+    ],
+    "guid": "https://ygbingo.github.io/post/2021-11-04-%E4%BD%BF%E7%94%A8label-studio%E6%A0%87%E6%B3%A8%E5%AF%B9%E8%AF%9D%E6%96%87%E4%BB%B6/"
+  },
+  "2021-10-26-使用label studio标注音频文件": {
+    "slug": "2021-10-26-使用label-studio标注音频文件",
+    "excerpt": "最近有个小朋友接个任务，帮助把音频转写成文字，并进行标注。 项目地址: speech-labeled 前提 公共的可访问audio文件地址 腾讯云账号并开通音频转写权限 已经搭建",
+    "tags": [
+      {
+        "slug": "machine-learning",
+        "title": "Machine Learning"
+      },
+      {
+        "slug": "label-studio",
+        "title": "Label Studio"
+      },
+      {
+        "slug": "asr",
+        "title": "ASR"
+      }
+    ],
+    "headings": [
+      "前提",
+      "步骤",
+      "1-预转写",
+      "1-1-创建转写任务",
+      "1-2-获取转写任务结果",
+      "2-创建标注项目",
+      "2-1-project-name",
+      "2-2-data-import",
+      "2-3-labeling-setup",
+      "2-4-确定标签",
+      "3-创建标注注解",
+      "4-人工审核"
+    ],
+    "guid": "https://ygbingo.github.io/post/2021-10-26-%E4%BD%BF%E7%94%A8label-studio%E6%A0%87%E6%B3%A8%E9%9F%B3%E9%A2%91%E6%96%87%E4%BB%B6/"
+  },
+  "2021-07-28-HDInsight Hive 创建数据库并映射到Azure Blob文件": {
+    "slug": "2021-07-28-hdinsight-hive-创建数据库并映射到azure-blob文件",
+    "excerpt": "最近需要搭建一套数据仓库，已经有了csv的数据源文件，怎么能直接把它映射到hdfs中呢？ 准备 Azure Blob容器 Azure HDInsight集群 创建blo",
+    "tags": [
+      {
+        "slug": "azure",
+        "title": "Azure"
+      },
+      {
+        "slug": "hive",
+        "title": "Hive"
+      },
+      {
+        "slug": "hdinsight",
+        "title": "HDInsight"
+      }
+    ],
+    "headings": [
+      "准备",
+      "创建blob目录",
+      "创建hive分区表",
+      "载入数据文件"
+    ],
+    "guid": "https://ygbingo.github.io/post/2021-07-28-hdinsight-hive-%E5%88%9B%E5%BB%BA%E6%95%B0%E6%8D%AE%E5%BA%93%E5%B9%B6%E6%98%A0%E5%B0%84%E5%88%B0azure-blob%E6%96%87%E4%BB%B6/"
+  },
+  "2021-01-18-K8s搭建ingress controller并被prometheus监控": {
+    "slug": "2021-01-18-k8s搭建ingress-controller并被prometheus监控",
+    "excerpt": "最近有个小伙伴在搭建k8s监控nginx-ingress-controller时发现监控不到，接下来就从0到1-搭建k8s，并配置prome",
+    "tags": [
+      {
+        "slug": "k8s",
+        "title": "k8s"
+      },
+      {
+        "slug": "prometheus",
+        "title": "prometheus"
+      },
+      {
+        "slug": "grafana",
+        "title": "grafana"
+      },
+      {
+        "slug": "nginx",
+        "title": "nginx"
+      }
+    ],
+    "headings": [
+      "1-申请一个aks集群",
+      "2-在本地实现对aks的控制",
+      "a-安装kubectl",
+      "b-连接到aks可以直接点击aks概述中的连接获取命令",
+      "c-验证是否连接成功",
+      "3-k8s-dashboard",
+      "a-部署dashboard",
+      "b-在本地访问dashboard",
+      "4-prometheus--grafana",
+      "a-安装prometheusgrafana",
+      "b-访问prometheus",
+      "c-访问grafana",
+      "5-ingress-controller",
+      "a-使用helm3安装nginx-ingress-controller",
+      "b-grafana中添加nginx-ingress-controller面板",
+      "qa",
+      "preference"
+    ],
+    "guid": "https://ygbingo.github.io/post/2021-01-18-k8s%E6%90%AD%E5%BB%BAingress-controller%E5%B9%B6%E8%A2%ABprometheus%E7%9B%91%E6%8E%A7/"
+  },
+  "2020-11-21-Python基础之每日练习": {
+    "slug": "2020-11-21-python基础之每日练习",
+    "excerpt": "Python条件语句是通过一条或多条语句的执行结果（True或者False）来决定执行的代码块。 Q&A(2020-11-30) 知识点：excel格式文件读取 openpyxl 合并下面两",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "python基础教学",
+        "title": "python基础教学"
+      }
+    ],
+    "headings": [
+      "qa2020-11-30",
+      "qa2020-11-28",
+      "如何理解类函数属性",
+      "qa2020-11-26",
+      "qa2020-11-24",
+      "qa2020-11-23",
+      "qa2020-11-22"
+    ],
+    "guid": "https://ygbingo.github.io/post/2020-11-21-python%E5%9F%BA%E7%A1%80%E4%B9%8B%E6%AF%8F%E6%97%A5%E7%BB%83%E4%B9%A0/"
+  },
+  "2020-11-18-Python基础之数据类型": {
+    "slug": "2020-11-18-python基础之数据类型",
+    "excerpt": "学习一个编程语言的第一步是什么？当然是类型啦！虽然各门语言的数据类型都差不多，但既然是刚入手，还是应该了解什么是数据类型？都有哪些数据类型？",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "python基础教学",
+        "title": "python基础教学"
+      }
+    ],
+    "headings": [
+      "qa",
+      "1-q-什么是数据类型python都有哪些数据类型",
+      "2-q-比较一下list和set的区别分别适用于什么场景",
+      "3-q-找到下面这个列表中重复的数字直接在处补充即可",
+      "4-q-什么是dict能用来做什么",
+      "5-q-找到下面两个字典中相同的key并把它们的value相加"
+    ],
+    "guid": "https://ygbingo.github.io/post/2020-11-18-python%E5%9F%BA%E7%A1%80%E4%B9%8B%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B/"
+  },
+  "2020-11-17-Anaconda+Pycharm开发环境搭建": {
+    "slug": "2020-11-17-anaconda+pycharm开发环境搭建",
+    "excerpt": "最近有个小伙伴问我，怎么能快速开始python开发，为了不让他踩坑，推荐了一套《anaconda+pycharm开发大法》 查看python和",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "python基础教学",
+        "title": "python基础教学"
+      }
+    ],
+    "headings": [
+      "查看python和conda版本号",
+      "0-安装anaconda和pycharm",
+      "1-配置conda数据源httpsblogcsdnnetjustdoforeverarticledetails104152801",
+      "2-配置conda库的默认安装路径httpswwwjb51netarticle149625htm",
+      "3-pycharm--anaconda环境搭建",
+      "a-创建项目",
+      "b-配置编译器",
+      "c-新建一个python-file",
+      "输出hello-world",
+      "qa",
+      "1-q-字符串和数字的区别是什么",
+      "2-q-拼接两个字符串并输出拼接结果使用join",
+      "答案",
+      "3-判断一下a-b-c的数据类型使用isinstance",
+      "答案-1"
+    ],
+    "guid": "https://ygbingo.github.io/post/2020-11-17-anaconda+pycharm%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/"
+  },
+  "2020-11-09-官方招聘网站收录(持续更新中)": {
+    "slug": "2020-11-09-官方招聘网站收录持续更新中",
+    "excerpt": "KEEP HUNGRY 部分校招社招网站可能一致 社会招聘 阿里巴巴: https://job.alibaba.com/zhaopin/index.htm?spm=a2obv.11410903.0.0.7a5d44f6kfYm3z 华为: https://career.huawei.com/reccampportal/portal5/index.html 百度: https://talent.baidu.com/external/baidu/index.html 腾讯: https://careers.tencent.com/home.html 字节跳动: https://job.bytedance.com/society/ 美团: https://zhaopin.meituan.com/ 快手: https://zhaopin.kuaishou.cn/recruit/e/#/official/index/ 京东: http://zhaopin.jd.com/home;jsessionid=04CC1CF6F27DDAB47AD813F81637F051.s1 360: http://hr.360.cn/hr/ 滴滴出行: https://talent.didiglobal.com/ 网易: https://campus.163.com/app/index PP视频",
+    "tags": [
+      {
+        "slug": "招聘求职",
+        "title": "招聘求职"
+      }
+    ],
+    "headings": [
+      "社会招聘",
+      "校园招聘",
+      "其他招聘平台"
+    ],
+    "guid": "https://ygbingo.github.io/post/2020-11-09-%E5%AE%98%E6%96%B9%E6%8B%9B%E8%81%98%E7%BD%91%E7%AB%99%E6%94%B6%E5%BD%95%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0%E4%B8%AD/"
+  },
+  "2020-11-09-通过修改系统时间进行仿真测试": {
+    "slug": "2020-11-09-通过修改系统时间进行仿真测试",
+    "excerpt": "最近有个小伙伴问我，他有一个python系统要测试，但是这个python系统每次都是获取系统当前时间，然后从数据库中获取实时数据，然而测试数",
+    "tags": [
+      {
+        "slug": "python",
+        "title": "python"
+      },
+      {
+        "slug": "faketime",
+        "title": "faketime"
+      }
+    ],
+    "headings": [
+      "python修改系统时间",
+      "背景",
+      "思路",
+      "尝试",
+      "faketimehttpsgithubcomwolfcwlibfaketime",
+      "操作",
+      "第一步安装fatetime可以在dockerfile中实现",
+      "第二步生成时间序列",
+      "第三步设置系统时间",
+      "后记"
+    ],
+    "guid": "https://ygbingo.github.io/post/2020-11-09-%E9%80%9A%E8%BF%87%E4%BF%AE%E6%94%B9%E7%B3%BB%E7%BB%9F%E6%97%B6%E9%97%B4%E8%BF%9B%E8%A1%8C%E4%BB%BF%E7%9C%9F%E6%B5%8B%E8%AF%95/"
+  },
+  "2020-09-24-DeepMove论文解读": {
+    "slug": "2020-09-24-deepmove论文解读",
+    "excerpt": "KEEP HUNGRY DeepMove 论文项目地址：https://github.com/vonfeng/DeepMove 研究基础 一些定义 轨迹序列(Trajectory Se",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "数据挖掘",
+        "title": "数据挖掘"
+      },
+      {
+        "slug": "城市计算",
+        "title": "城市计算"
+      }
+    ],
+    "headings": [
+      "deepmove",
+      "研究基础",
+      "一些定义",
+      "循环神经网络",
+      "deepmove模型",
+      "multi-modal-recurrent-prediction框架",
+      "基于历史的注意力机制模块",
+      "训练方法",
+      "实验",
+      "数据集",
+      "实验设置",
+      "baseline",
+      "参数设置",
+      "实验结果",
+      "历史注意力机制的输出可视化",
+      "模型的变种比较"
+    ],
+    "guid": "https://ygbingo.github.io/post/2020-09-24-deepmove%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/"
+  },
+  "2020-07-13-几种常见的噪声": {
+    "slug": "2020-07-13-几种常见的噪声",
+    "excerpt": "今天很残酷，明天更残酷，后天更美好，但是绝大部分人是死在明天晚上，只有那些真正的英雄才能见到后天的太阳。 - 马云 常见的噪声 高斯噪声 高斯噪声是指",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "图像识别",
+        "title": "图像识别"
+      }
+    ],
+    "headings": [
+      "常见的噪声",
+      "高斯噪声",
+      "产生原因",
+      "泊松噪声",
+      "乘性噪声",
+      "椒盐噪声"
+    ],
+    "guid": "https://ygbingo.github.io/post/2020-07-13-%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E7%9A%84%E5%99%AA%E5%A3%B0/"
+  },
+  "2020-07-13-时空数据挖掘": {
+    "slug": "2020-07-13-时空数据挖掘",
+    "excerpt": "自己不能胜任的事情，切莫轻易答应别人，一旦答应了别人，就必须实践自己的诺言。—— 华盛顿 时空挖掘概要 时空数据整体介绍 时空数据 时空数据的处理方法",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "数据挖掘",
+        "title": "数据挖掘"
+      },
+      {
+        "slug": "城市计算",
+        "title": "城市计算"
+      }
+    ],
+    "headings": [
+      "时空挖掘概要",
+      "时空数据整体介绍",
+      "imagepnghttpsintranetproxyalipaycomskylarklark02020png2305521594631114555-d2a5e62f-b567-45b6-8b90-4ecd60c51b58pngalignleftdisplayinlineheight448margin5bobject20object5dnameimagepngoriginheight896originwidth1096size422517statusdonestylenonewidth548",
+      "时空数据",
+      "时空数据的处理方法",
+      "噪声过滤",
+      "驻留点检测",
+      "轨迹压缩",
+      "轨迹分割",
+      "地图匹配",
+      "时空数据的管理",
+      "轨迹索引与检索",
+      "轨迹的距离和相似度",
+      "时空数据中的不确定性",
+      "减少轨迹数据中的不确定性",
+      "轨迹数据中的隐私问题",
+      "轨迹数据的模式挖掘",
+      "同步移动模式",
+      "轨迹聚类",
+      "从轨迹中挖掘顺序模式",
+      "从轨迹中挖掘周期模式",
+      "轨迹分类",
+      "轨迹异常检测",
+      "检测异常轨迹",
+      "通过轨迹识别异常事件",
+      "轨迹数据的多模态",
+      "轨迹---图",
+      "轨迹---矩阵",
+      "轨迹---张量",
+      "资源",
+      "公开的轨迹数据集",
+      "一些交通流量生成器帮助产生大量的轨迹数据",
+      "相关的期刊和会议",
+      "展望until-2014",
+      "preference"
+    ],
+    "guid": "https://ygbingo.github.io/post/2020-07-13-%E6%97%B6%E7%A9%BA%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98/"
+  },
+  "2019-10-24-【转】windows环境下安装Pytorch": {
+    "slug": "2019-10-24-转windows环境下安装pytorch",
+    "excerpt": "今天很残酷，明天更残酷，后天更美好，但是绝大部分人是死在明天晚上，只有那些真正的英雄才能见到后天的太阳。 - 马云 WIn10+Anaconda环",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "pytorch",
+        "title": "Pytorch"
+      }
+    ],
+    "headings": [
+      "win10anaconda环境下安装pytorch避坑指南httpswwwjb51netarticle155635htm"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-10-24-%E8%BD%ACwindows%E7%8E%AF%E5%A2%83%E4%B8%8B%E5%AE%89%E8%A3%85pytorch/"
+  },
+  "2019-10-09-十六大经典算法-KNN最近邻": {
+    "slug": "2019-10-09-十六大经典算法-knn最近邻",
+    "excerpt": "“物以类聚，人以群分” — 《战国策·齐策三》",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "knn",
+        "title": "KNN"
+      }
+    ],
+    "headings": [],
+    "guid": "https://ygbingo.github.io/post/2019-10-09-%E5%8D%81%E5%85%AD%E5%A4%A7%E7%BB%8F%E5%85%B8%E7%AE%97%E6%B3%95-knn%E6%9C%80%E8%BF%91%E9%82%BB/"
+  },
+  "2019-10-09-十六大经典算法": {
+    "slug": "2019-10-09-十六大经典算法",
+    "excerpt": "我要一步一步往上爬、 在最高点乘着叶片往前飞、 小小的天流过的泪和汗、 总有一天我有属于我的天、 | K-NN最近邻 | 线性回归 | 罗辑回归 | PCA | | 凸优化",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      }
+    ],
+    "headings": [],
+    "guid": "https://ygbingo.github.io/post/2019-10-09-%E5%8D%81%E5%85%AD%E5%A4%A7%E7%BB%8F%E5%85%B8%E7%AE%97%E6%B3%95/"
+  },
+  "2019-09-16-建立多个git域名关联": {
+    "slug": "2019-09-16-建立多个git域名关联",
+    "excerpt": "要把大象装冰箱，总共分几步 生成密钥文件 1 $ ssh-keygen -t rsa -f filename -C email@email.com 注意：上述代码中filename是密钥文件名(默认是id_rsa)，email@em",
+    "tags": [
+      {
+        "slug": "git",
+        "title": "git"
+      }
+    ],
+    "headings": [
+      "生成密钥文件",
+      "导入ssh-key",
+      "复制pub文件内容",
+      "粘贴到githubgitlab上",
+      "设置本地密钥",
+      "新建config文件",
+      "配置config"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-09-16-%E5%BB%BA%E7%AB%8B%E5%A4%9A%E4%B8%AAgit%E5%9F%9F%E5%90%8D%E5%85%B3%E8%81%94/"
+  },
+  "2019-09-16-知识图谱论文推荐": {
+    "slug": "2019-09-16-知识图谱论文推荐",
+    "excerpt": "学海无涯苦作舟，独居深山老林中 知识推理 2010，PRA：Relational retrieval using a combination of path-constrained random walks, Machine Learning. 将图谱中的路径做为特征，构建路径的关系分类模",
+    "tags": [
+      {
+        "slug": "知识图谱",
+        "title": "知识图谱"
+      }
+    ],
+    "headings": [
+      "知识推理",
+      "关系抽取"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-09-16-%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E8%AE%BA%E6%96%87%E6%8E%A8%E8%8D%90/"
+  },
+  "2019-07-10-【OpenCV4文档】目录": {
+    "slug": "2019-07-10-opencv4文档目录",
+    "excerpt": "【OpenCV文档】目录 最近接到一个图像项目，之前都是直接从github上找现成的，这次从头学起发现有很多内容，看了看官方文档，通过该形式记",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "图像处理",
+        "title": "图像处理"
+      },
+      {
+        "slug": "java",
+        "title": "Java"
+      },
+      {
+        "slug": "opencv",
+        "title": "OpenCV"
+      }
+    ],
+    "headings": [
+      "opencv文档目录",
+      "opencv介绍",
+      "核心库core",
+      "图片处理库imgproc",
+      "高级gui和媒体highgui",
+      "图片的输入和输出imgcodecs",
+      "视频的输入和输出videoio",
+      "摄像头聚焦和3d建模calib3d",
+      "2d特征框架feature2d",
+      "视频分析video",
+      "实体检测objdetect",
+      "深度神经网络dnn",
+      "机器学习ml",
+      "图形apigapi",
+      "摄像计算photo",
+      "图像拼接stitching",
+      "使用gpu加速cuda模块",
+      "ios"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-10-opencv4%E6%96%87%E6%A1%A3%E7%9B%AE%E5%BD%95/"
+  },
+  "2019-07-10-【OpenCV4文档01】Core": {
+    "slug": "2019-07-10-opencv4文档01core",
+    "excerpt": "矩阵：基本图像容器 兼容性：> OpenCV 2.0 您将学习如何将图像存储在内存中以及如何将其内容打印到控制台。 我们有多种方法可以从现实世界中获取数字图像",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "图像处理",
+        "title": "图像处理"
+      },
+      {
+        "slug": "java",
+        "title": "Java"
+      },
+      {
+        "slug": "opencv",
+        "title": "OpenCV"
+      },
+      {
+        "slug": "core",
+        "title": "Core"
+      }
+    ],
+    "headings": [
+      "矩阵基本图像容器",
+      "矩阵mat",
+      "存储方法",
+      "明确的创建一个mat对象"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-10-opencv4%E6%96%87%E6%A1%A301core/"
+  },
+  "2019-07-10-【OpenCV4文档09】Objdetect": {
+    "slug": "2019-07-10-opencv4文档09objdetect",
+    "excerpt": "级联分类器 支持语言：C++，Java，Python 编译条件：> OpenCV 2.0 学习如何从图片或视频中找到目标。 目标 使用 cv::CascadeClassifier 类从视频流中检测物体，将用",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "图像处理",
+        "title": "图像处理"
+      },
+      {
+        "slug": "java",
+        "title": "Java"
+      },
+      {
+        "slug": "opencv",
+        "title": "OpenCV"
+      },
+      {
+        "slug": "objdetect",
+        "title": "Objdetect"
+      }
+    ],
+    "headings": [
+      "级联分类器",
+      "目标",
+      "代码",
+      "效果",
+      "其他资源",
+      "训练级联分类器",
+      "介绍",
+      "重要提醒",
+      "准备训练数据",
+      "负样本",
+      "正样本",
+      "另外注意",
+      "使用opencv的集成注释工具",
+      "级联训练"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-10-opencv4%E6%96%87%E6%A1%A309objdetect/"
+  },
+  "2019-07-09-Java DPI介绍": {
+    "slug": "2019-07-09-java-dpi介绍",
+    "excerpt": "Java BufferedImageClass Java BufferedImage类是Image类的子类。 它用于处理和操作图像数据。 BufferedImage由图像数据的ColorModel",
+    "tags": [
+      {
+        "slug": "机器学习",
+        "title": "机器学习"
+      },
+      {
+        "slug": "图像处理",
+        "title": "图像处理"
+      },
+      {
+        "slug": "java",
+        "title": "Java"
+      },
+      {
+        "slug": "opencv",
+        "title": "OpenCV"
+      }
+    ],
+    "headings": [
+      "java-bufferedimageclass",
+      "例子在屏幕上画一些文本",
+      "例子从网络上下载图片",
+      "图片像素",
+      "例子显示一个1010尺寸图片的像素信息",
+      "灰度化",
+      "以下示例演示如何使用java-bufferedimage类将图像转换为灰度",
+      "图像增强增强图像对比度",
+      "使用imgproc增强图片对比度",
+      "增强图像亮度",
+      "增强一个图片的亮度",
+      "增强图像清晰度",
+      "使用imgproc和core蜕化图片",
+      "图像压缩技术",
+      "使用imagewriteparam压缩图片",
+      "给图片加边框",
+      "使用opencv的copymakeborder方法给图片添加不同种类的边框",
+      "图像金字塔技术",
+      "使用imgproc类实现图像分辨率的调高或降低",
+      "阈值基础",
+      "使用imgproc对图像做阈值处理",
+      "图像形状转换",
+      "使用core反转图像",
+      "使用高斯滤波器",
+      "使用imgproc对一个图像应用高斯滤波器",
+      "应用箱式滤波器",
+      "使用imgproc应用箱式滤波器",
+      "侵蚀和扩张",
+      "使用imgproc实现图片的侵蚀和扩张",
+      "使用水印",
+      "应用文本水印",
+      "应用图片水印",
+      "了解卷积",
+      "对灰度图使用卷积",
+      "使用prewitt算子",
+      "在灰度图片上使用prewitt算子",
+      "应用sobel算子",
+      "对一个灰度图片使用sobel算子",
+      "应用kirsch算子",
+      "在灰度图片上使用kirsch",
+      "应用加权平均滤波器",
+      "对灰度图应用加权滤波器",
+      "创造变焦效果",
+      "对一张图片添加变焦效果",
+      "开源库"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-09-java-dpi%E4%BB%8B%E7%BB%8D/"
+  },
+  "2019-07-05-从0到1搭建Neo4j": {
+    "slug": "2019-07-05-从0到1搭建neo4j",
+    "excerpt": "搭建Neo4j图形数据库环境 保持快乐，你就会干得好，就更成功、更健康，对别人也就更仁慈。——马克斯威尔·马尔兹 Neo4j是一个高性能的,NO",
+    "tags": [
+      {
+        "slug": "知识图谱",
+        "title": "知识图谱"
+      },
+      {
+        "slug": "nlp",
+        "title": "NLP"
+      },
+      {
+        "slug": "知识表示",
+        "title": "知识表示"
+      },
+      {
+        "slug": "neo4j",
+        "title": "Neo4j"
+      }
+    ],
+    "headings": [
+      "搭建neo4j图形数据库环境",
+      "环境介绍",
+      "1-java环境搭建",
+      "11-下载jdk",
+      "12-mac系统下载的是dmg文件直接安装即可",
+      "13-验证java安装成功",
+      "2-安装neo4j",
+      "21-下载安装包",
+      "22-解压",
+      "23-启动neo4j",
+      "24-访问neo4j",
+      "25-关闭neo4j服务"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-05-%E4%BB%8E0%E5%88%B01%E6%90%AD%E5%BB%BAneo4j/"
+  },
+  "2019-07-08-海康威视视频检测系统": {
+    "slug": "2019-07-08-海康威视视频检测系统",
+    "excerpt": "海康威视视频流解析 产品型号：DS-2DC2204IW-D3/W 基于Java对视频流的图像解析 基于Java的实体检测 基于Java的颜色识别 基于",
+    "tags": [
+      {
+        "slug": "知识图谱",
+        "title": "知识图谱"
+      },
+      {
+        "slug": "nlp",
+        "title": "NLP"
+      },
+      {
+        "slug": "知识表示",
+        "title": "知识表示"
+      },
+      {
+        "slug": "neo4j",
+        "title": "Neo4j"
+      }
+    ],
+    "headings": [
+      "海康威视视频流解析",
+      "基于java对视频流的图像解析",
+      "基于java的实体检测",
+      "基于java的颜色识别",
+      "基于java的二维码条形码识别",
+      "打包并布到android端"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-08-%E6%B5%B7%E5%BA%B7%E5%A8%81%E8%A7%86%E8%A7%86%E9%A2%91%E6%A3%80%E6%B5%8B%E7%B3%BB%E7%BB%9F/"
+  },
+  "2019-07-03-HyTE论文解读": {
+    "slug": "2019-07-03-hyte论文解读",
+    "excerpt": "一个人可以非常清贫、困顿、低微，但是不可以没有梦想。只要梦想一天，只要梦想存在一天，就可以改变自己的处境。 — 奥普拉·温弗瑞 Trans系列的主",
+    "tags": [
+      {
+        "slug": "知识图谱",
+        "title": "知识图谱"
+      },
+      {
+        "slug": "nlp",
+        "title": "NLP"
+      },
+      {
+        "slug": "知识表示",
+        "title": "知识表示"
+      }
+    ],
+    "headings": [
+      "hyte-hyperplane-based-temporally-aware-knowledge-graph-embeddingbr论文httptalukdarnetpapersemnlp2018_hytepdf实现httpsgithubcommalllabiischyte",
+      "作者",
+      "解决的问题",
+      "目的",
+      "方法",
+      "实验",
+      "结论与未来工作"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-03-hyte%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/"
+  },
+  "2019-07-03-动态知识图谱补全整合": {
+    "slug": "2019-07-03-动态知识图谱补全整合",
+    "excerpt": "喷泉的高度不会超越它的源头，一个人的事业也是这样，他的成就决不会超过自己的信念。— 亚莫拉罕·林肯 动态知识图谱简介 本页面总结了有关",
+    "tags": [
+      {
+        "slug": "知识图谱",
+        "title": "知识图谱"
+      },
+      {
+        "slug": "nlp",
+        "title": "NLP"
+      },
+      {
+        "slug": "知识表示",
+        "title": "知识表示"
+      }
+    ],
+    "headings": [
+      "动态知识图谱简介",
+      "目录",
+      "动态知识图谱演进temporal-knowledge-graph-completion",
+      "dynamic-graph-embedding",
+      "knowledge-graph-embedding",
+      "static-graph-embedding",
+      "other-survey-papers",
+      "others",
+      "useful-libararies"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-03-%E5%8A%A8%E6%80%81%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E8%A1%A5%E5%85%A8%E6%95%B4%E5%90%88/"
+  },
+  "2019-07-02-TransE论文解读": {
+    "slug": "2019-07-02-transe论文解读",
+    "excerpt": "Trans系列的主题是基于翻译模型的知识表示学习，主要用来解决知识表示和推理的问题。本文主要介绍TransE和数据集Wordnet、Free",
+    "tags": [
+      {
+        "slug": "知识图谱",
+        "title": "知识图谱"
+      },
+      {
+        "slug": "nlp",
+        "title": "NLP"
+      },
+      {
+        "slug": "知识表示",
+        "title": "知识表示"
+      }
+    ],
+    "headings": [
+      "translating-embeddings-for-modeling-multi-relational-data",
+      "作者",
+      "解决的问题",
+      "目的",
+      "方法",
+      "实验",
+      "结论与未来工作"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-07-02-transe%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/"
+  },
+  "2019-06-24-从0到1实现自动聊天机器人": {
+    "slug": "2019-06-24-从0到1实现自动聊天机器人",
+    "excerpt": "How are you ? I’m fine, Thank you, And you? I’m fine too. 最基础的基于规则(base-rule)的聊天机器人 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 import random # 打招呼",
+    "tags": [
+      {
+        "slug": "深度学习",
+        "title": "深度学习"
+      },
+      {
+        "slug": "nlp",
+        "title": "NLP"
+      }
+    ],
+    "headings": [
+      "最基础的基于规则base-rule的聊天机器人",
+      "通过构建简单知识图谱",
+      "基于gtts实现钢铁侠的javis"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-06-24-%E4%BB%8E0%E5%88%B01%E5%AE%9E%E7%8E%B0%E8%87%AA%E5%8A%A8%E8%81%8A%E5%A4%A9%E6%9C%BA%E5%99%A8%E4%BA%BA/"
+  },
+  "2019-06-22-Hyperledger简介": {
+    "slug": "2019-06-22-hyperledger简介",
+    "excerpt": "Hyperledger是一项开源协作，旨在推动跨行业区块链技术的发展。 这是一项全球合作，包括银行，金融，物联网，制造，供应链和技术领域的领导",
+    "tags": [
+      {
+        "slug": "hyperledger",
+        "title": "Hyperledger"
+      },
+      {
+        "slug": "区块链",
+        "title": "区块链"
+      }
+    ],
+    "headings": [
+      "为什么要用hyperledger",
+      "区块链blockchain",
+      "hyperledger的诞生",
+      "开源的好处",
+      "hyperledger设计理念",
+      "框架",
+      "hyperledger推广和孵化的一些框架",
+      "主流的hyperledger框架",
+      "工具",
+      "主流的hyperledger工具"
+    ],
+    "guid": "https://ygbingo.github.io/post/2019-06-22-hyperledger%E7%AE%80%E4%BB%8B/"
+  }
+}

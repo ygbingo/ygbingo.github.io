@@ -1,0 +1,26 @@
+---
+import { formatDate, postPath, tagPath, type Post } from '../lib/blog';
+
+interface Props {
+  posts: Post[];
+  excerpts?: boolean;
+}
+
+const { posts, excerpts = true } = Astro.props;
+---
+{posts.length > 0 ? (
+  <ol class="post-list">
+    {posts.map((post) => (
+      <li class="post-row">
+        <time class="date" datetime={post.date.toISOString()}>{formatDate(post.date)}</time>
+        <div>
+          <h3><a href={postPath(post.slug)}>{post.title}</a></h3>
+          {excerpts && post.excerpt && <p>{post.excerpt}</p>}
+          {excerpts && post.tags.length > 0 && <div class="post-tags">
+            {post.tags.slice(0, 3).map((tag) => <a href={tagPath(tag.slug)}>{tag.title}</a>)}
+          </div>}
+        </div>
+      </li>
+    ))}
+  </ol>
+) : <p class="muted">这个主题暂无文章。</p>}

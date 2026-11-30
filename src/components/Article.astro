@@ -1,0 +1,39 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { formatDate, postPath, tagPath, type Post } from '../lib/blog';
+
+const { post } = Astro.props as { post: Post };
+const rendered = post.entry ? await render(post.entry) : undefined;
+const Content = rendered?.Content;
+const headings = rendered?.headings.filter((heading) => heading.depth <= 3) ?? [];
+---
+<BaseLayout title={post.title} description={post.excerpt || undefined} canonical={postPath(post.slug)} section="archive">
+  <div class="article-header">
+    <a class="back-link" href="/post/">← 文章归档</a>
+    <h1>{post.title}</h1>
+    <div class="article-meta">
+      <time class="date" datetime={post.date.toISOString()}>{formatDate(post.date)}</time>
+      {post.tags.length > 0 && <div class="post-tags">
+        {post.tags.map((tag) => <a href={tagPath(tag.slug)}>{tag.title}</a>)}
+      </div>}
+    </div>
+  </div>
+  <div class="reading-layout">
+    <article class="prose">
+      {Content ? <Content /> : <Fragment set:html={post.html} />}
+    </article>
+    {headings.length > 0 && <aside class="toc">
+      <nav aria-labelledby="toc-title">
+        <h2 id="toc-title">本文目录</h2>
+        <ol>
+          {headings.map((heading) => (
+            <li class:list={[heading.depth === 3 && 'toc-nested']}>
+              <a href={'#' + encodeURIComponent(heading.slug)}>{heading.text}</a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+    </aside>}
+  </div>
+</BaseLayout>
