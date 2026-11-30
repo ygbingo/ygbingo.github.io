@@ -30,8 +30,9 @@ const nav = [
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonicalUrl} />
     <link rel="alternate" type="application/rss+xml" title={siteTitle} href="/index.xml" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/brand/yg-bingo-16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/brand/yg-bingo-32.png" />
+    <link rel="apple-touch-icon" href="/brand/yg-bingo-180.png" />
     <slot name="head" />
     {analytics && <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" fetchpriority="low" data-cf-beacon='{"token":"c7432d80e27f497aa43b46e504a66990"}'></script>}
   </head>
@@ -40,7 +41,7 @@ const nav = [
     <header class="site-header">
       <div class="frame header-row">
         <a class="brand" href="/" aria-label="Bingo’s Blog 首页">
-          <img class="brand-mark" src="/android-chrome-192x192.png" width="192" height="192" alt="" />
+          <img class="brand-mark" src="/brand/yg-bingo-32.png" srcset="/brand/yg-bingo-64.png 2x" width="32" height="32" alt="" />
           <span>Bingo’s Blog</span>
         </a>
         <nav class="site-nav" aria-label="主导航">

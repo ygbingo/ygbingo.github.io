@@ -34,7 +34,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-r
 .header-row, .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-block-size: 4.7rem; }
 .brand { display: inline-flex; align-items: center; gap: .7rem; white-space: nowrap; font-weight: 700; }
 .brand, .site-nav a, .site-footer a { text-decoration: none; }
-.brand-mark { display: block; inline-size: 2.05rem; block-size: 2.05rem; flex: none; border-radius: 50%; }
+.brand-mark { display: block; inline-size: 2rem; block-size: 2rem; flex: none; border-radius: 50%; outline: 1px solid var(--rule); }
 .site-nav, .site-footer nav { display: flex; gap: clamp(.8rem, 2.5vw, 2rem); align-items: center; flex-wrap: wrap; }
 .site-nav a { font-size: .91rem; font-weight: 600; padding-block: .45rem; }
 .site-nav a:hover, .site-footer a:hover, .site-nav a[aria-current] { color: var(--accent); }
